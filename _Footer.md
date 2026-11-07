@@ -1,0 +1,1 @@
+[lazyhub repository](https://github.com/saketh-kowtha/lazyhub) · [Issues](https://github.com/saketh-kowtha/lazyhub/issues) · [Releases](https://github.com/saketh-kowtha/lazyhub/releases) · [Security policy](https://github.com/saketh-kowtha/lazyhub/blob/main/SECURITY.md) · The wiki summarises the repo docs; the repo is authoritative.
